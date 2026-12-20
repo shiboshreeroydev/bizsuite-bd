@@ -11,8 +11,9 @@ no dead buttons.
 
 Developed by **Shiboshree Roy** • Qodora Software Solution Service Ltd., Banani, Dhaka.
 
-**Current release: v1.0.1** — professional logo & branding (sidebar, hero, favicon,
-banner, Android launcher icon). Live demo: https://shiboshreeroydev.github.io/bizsuite-bd/
+**Current release: v1.0.2** — auto-update from GitHub Releases (Android app
+checks on launch + sidebar "Check for update"; web sidebar shows version and
+links to the newest release), professional logo & README banner fix.
 
 ## The 15 Softwares (App Registry)
 
@@ -116,6 +117,7 @@ css/styles.css        Dark teal/navy + green theme, responsive, print styles
 js/registry.js        App Registry: 15 softwares, modules, fields (exact keys/names)
 js/core.js            Pure logic: money, store/CRUD, dashboard, POS stock, CSV, reports
 js/app.js             UI engine: registry home, dashboards, CRUD screens, POS, reports
+js/update.js          Update check: semver + GitHub Releases API, sidebar version/button
 data/app-registry.json  Machine-readable registry seed
 docs/MODULES.md       Per-software module & field documentation
 tests/run-tests.js    Node tests: registry exactness, money, CRUD, POS, dashboard
@@ -127,9 +129,18 @@ tests/dom-smoke.js    Headless boot + demo-seed smoke test (DOM shim)
 ```bash
 node tests/run-tests.js   # 10 checks: registry, money math, CRUD, POS stock, dashboard, CSV
 node tests/dom-smoke.js   # boots the app headlessly, seeds all 15 softwares
+node tests/update-test.js # semver + GitHub release parsing for auto-update
 ```
 
 ## Changelog
+
+- **v1.0.2** — **Auto-update**: Android app checks GitHub Releases on launch
+  (throttled, silent offline, never forced) and from the sidebar
+  "Check for update" button; downloads the new APK, verifies SHA-256 when
+  published, and opens the installer (allow "Install unknown apps" once).
+  Web sidebar shows `Web v1.0.2` with the same check linking to the release.
+  Logo banner fix folded in (SVG banner renders in README). APK v1.0.2
+  (versionCode 3) installs over v1.0.0/v1.0.1, same signing key, data kept.
 
 - **v1.0.1** — Professional BizSuite BD logo everywhere: web sidebar + registry
   hero, favicon, README/social banner, Android launcher icon (adaptive +
