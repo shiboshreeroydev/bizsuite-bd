@@ -237,9 +237,11 @@
     const list = REGISTRY.filter((sw) => !q ||
       (sw.key + ' ' + sw.en + ' ' + sw.bn + ' ' + sw.desc).toLowerCase().includes(q));
     $('#view').innerHTML =
-      '<section class="hero"><h2>BizSuite BD — One Platform • Every Business Industry</h2>' +
+      '<section class="hero"><div class="hero-brand">' +
+      '<img class="hero-logo" src="assets/logo.svg" alt="BizSuite BD logo" width="84" height="84">' +
+      '<div><h2>BizSuite BD — One Platform • Every Business Industry</h2>' +
       '<p>15টি পূর্ণাঙ্গ ব্যবসায়িক সফটওয়্যার একসাথে — construction থেকে e-commerce পর্যন্ত। ' +
-      'প্রতিটি সফটওয়্যারে নিজস্ব dashboard, module, হিসাব ও report; সব সংখ্যা আপনার আসল data থেকে হিসাব করা।</p></section>' +
+      'প্রতিটি সফটওয়্যারে নিজস্ব dashboard, module, হিসাব ও report; সব সংখ্যা আপনার আসল data থেকে হিসাব করা।</p></div></div></section>' +
       '<div class="toolbar"><input class="input grow" id="homeSearch" placeholder="Search software… (e.g. pharmacy, ফার্মেসি, retail_pos)" value="' + esc(nav.homeQ) + '">' +
       (hasDemo() ? '<button class="btn ghost" id="clearDemo">🧹 Clear demo data</button>' : '') +
       (totalRecordsAll() === 0 ? '<button class="btn" id="loadDemo">Load starter data</button>' : '') +

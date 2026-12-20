@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">BizSuite BD logo</title>
+  <desc id="desc">App-grid tiles forming the letter B — 15 business softwares in one platform.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06232e"/>
+      <stop offset="0.55" stop-color="#0b5563"/>
+      <stop offset="1" stop-color="#0e7c86"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="113" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="100" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="4"/>
+  <rect x="141" y="110" width="48" height="48" rx="12" fill="#ffffff"/>
+  <rect x="202" y="110" width="48" height="48" rx="12" fill="#d6f8ea"/>
+  <rect x="263" y="110" width="48" height="48" rx="12" fill="#acf1d6"/>
+  <rect x="141" y="171" width="48" height="48" rx="12" fill="#d6f8ea"/>
+  <rect x="324" y="171" width="48" height="48" rx="12" fill="#63e2aa"/>
+  <rect x="141" y="232" width="48" height="48" rx="12" fill="#acf1d6"/>
+  <rect x="202" y="232" width="48" height="48" rx="12" fill="#83eac1"/>
+  <rect x="263" y="232" width="48" height="48" rx="12" fill="#63e2aa"/>
+  <rect x="141" y="293" width="48" height="48" rx="12" fill="#83eac1"/>
+  <rect x="324" y="293" width="48" height="48" rx="12" fill="#38cf77"/>
+  <rect x="141" y="354" width="48" height="48" rx="12" fill="#63e2aa"/>
+  <rect x="202" y="354" width="48" height="48" rx="12" fill="#4dd891"/>
+  <rect x="263" y="354" width="48" height="48" rx="12" fill="#38cf77"/>
+</svg>

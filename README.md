@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="BizSuite BD — One Platform, Every Business Industry" width="100%">
+</p>
+
 # BizSuite BD — One Platform • Every Business Industry
 
 **15 real-world business softwares in one platform** for Bangladesh businesses —
@@ -6,6 +10,9 @@ and every dashboard number computed from your actual records. No dummy stats,
 no dead buttons.
 
 Developed by **Shiboshree Roy** • Qodora Software Solution Service Ltd., Banani, Dhaka.
+
+**Current release: v1.0.1** — professional logo & branding (sidebar, hero, favicon,
+banner, Android launcher icon). Live demo: https://shiboshreeroydev.github.io/bizsuite-bd/
 
 ## The 15 Softwares (App Registry)
 
@@ -100,6 +107,10 @@ e-commerce order pipeline (pending → confirmed → shipped → delivered).
 
 ```
 index.html            App shell (sidebar + topbar)
+assets/logo.svg       BizSuite BD logo (scalable master, app-grid "B")
+assets/logo-512.png   Logo 512×512
+assets/banner.png     README/social banner 1280×640
+assets/favicon.png    Browser favicon
 css/styles.css        Dark teal/navy + green theme, responsive, print styles
 js/registry.js        App Registry: 15 softwares, modules, fields (exact keys/names)
 js/core.js            Pure logic: money, store/CRUD, dashboard, POS stock, CSV, reports
@@ -116,6 +127,14 @@ tests/dom-smoke.js    Headless boot + demo-seed smoke test (DOM shim)
 node tests/run-tests.js   # 10 checks: registry, money math, CRUD, POS stock, dashboard, CSV
 node tests/dom-smoke.js   # boots the app headlessly, seeds all 15 softwares
 ```
+
+## Changelog
+
+- **v1.0.1** — Professional BizSuite BD logo everywhere: web sidebar + registry
+  hero, favicon, README/social banner, Android launcher icon (adaptive +
+  legacy). Android APK v1.0.1 (versionCode 2) installs over v1.0.0.
+- **v1.0.0** — Initial release: 15 business softwares, 91 modules, web suite,
+  GitHub Pages live demo, offline Android APK.
 
 ## License
 
