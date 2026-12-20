@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="BizSuite BD — One Platform, Every Business Industry" width="100%">
+  <img src="assets/banner.svg" alt="BizSuite BD — One Platform, Every Business Industry" width="100%">
 </p>
 
 # BizSuite BD — One Platform • Every Business Industry
@@ -109,7 +109,8 @@ e-commerce order pipeline (pending → confirmed → shipped → delivered).
 index.html            App shell (sidebar + topbar)
 assets/logo.svg       BizSuite BD logo (scalable master, app-grid "B")
 assets/logo-512.png   Logo 512×512
-assets/banner.png     README/social banner 1280×640
+assets/banner.svg     README/social banner 1280×640 (SVG, renders on GitHub)
+assets/banner.png     README/social banner PNG (in release/APK bundle)
 assets/favicon.png    Browser favicon
 css/styles.css        Dark teal/navy + green theme, responsive, print styles
 js/registry.js        App Registry: 15 softwares, modules, fields (exact keys/names)
