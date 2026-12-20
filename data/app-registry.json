@@ -1,0 +1,1693 @@
+{
+  "name": "BizSuite BD",
+  "tagline": "One Platform • Every Business Industry",
+  "developer": "Shiboshree Roy",
+  "company": "Qodora Software Solution Service Ltd.",
+  "version": 1,
+  "softwares": [
+    {
+      "key": "construction",
+      "name_en": "Construction & Contracting",
+      "name_bn": "কনস্ট্রাকশন ও ঠিকাদারি",
+      "icon": "🏗️",
+      "description": "Projects, BOQ estimates, materials, labour, site expenses, client bills & payments.",
+      "modules": [
+        {
+          "id": "projects",
+          "label_en": "Projects",
+          "label_bn": "প্রজেক্ট",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "client",
+            "phone",
+            "site",
+            "startDate",
+            "endDate",
+            "budget",
+            "progress",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "boq",
+          "label_en": "BOQ / Estimates",
+          "label_bn": "বিওকিউ / এস্টিমেট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "project",
+            "item",
+            "unit",
+            "qty",
+            "rate",
+            "total",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "materials",
+          "label_en": "Materials",
+          "label_bn": "মালামাল",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "labour",
+          "label_en": "Labour & Contractors",
+          "label_bn": "শ্রমিক ও ঠিকাদার",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "name",
+            "phone",
+            "type",
+            "workers",
+            "rate",
+            "days",
+            "amount",
+            "advance",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "siteExpenses",
+          "label_en": "Site Expenses",
+          "label_bn": "সাইট খরচ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "title",
+            "category",
+            "amount",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "clientBills",
+          "label_en": "Client Bills",
+          "label_bn": "ক্লায়েন্ট বিল",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "payments",
+          "label_en": "Payments",
+          "label_bn": "পেমেন্ট",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "project",
+            "amount",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "retail_pos",
+      "name_en": "Retail Shop & POS",
+      "name_bn": "দোকান ও পিওএস",
+      "icon": "🛒",
+      "description": "Fast POS billing, products & stock, purchases, customers, suppliers, dues & expenses.",
+      "modules": [
+        {
+          "id": "products",
+          "label_en": "Products",
+          "label_bn": "পণ্য",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "sku",
+            "category",
+            "unit",
+            "cost",
+            "price",
+            "stock",
+            "lowStock",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "sales",
+          "label_en": "POS Sales",
+          "label_bn": "বিক্রয়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "purchases",
+          "label_en": "Purchases",
+          "label_bn": "ক্রয়",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "customers",
+          "label_en": "Customers",
+          "label_bn": "ক্রেতা",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "suppliers",
+          "label_en": "Suppliers",
+          "label_bn": "সরবরাহকারী",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "expenses",
+          "label_en": "Expenses",
+          "label_bn": "খরচ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "title",
+            "category",
+            "amount",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wholesale",
+      "name_en": "Wholesale & Distribution",
+      "name_bn": "পাইকারি ও ডিস্ট্রিবিউশন",
+      "icon": "📦",
+      "description": "Dealers with price tiers & credit limits, bulk orders, challans, stock and due collection.",
+      "modules": [
+        {
+          "id": "dealers",
+          "label_en": "Dealers",
+          "label_bn": "ডিলার",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note",
+            "tier",
+            "creditLimit",
+            "area"
+          ]
+        },
+        {
+          "id": "orders",
+          "label_en": "Orders",
+          "label_bn": "অর্ডার",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "challans",
+          "label_en": "Delivery Challans",
+          "label_bn": "ডেলিভারি চালান",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "challanNo",
+            "party",
+            "items",
+            "total",
+            "vehicle",
+            "driver",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "products",
+          "label_en": "Products / Stock",
+          "label_bn": "পণ্য / স্টক",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "sku",
+            "category",
+            "unit",
+            "cost",
+            "price",
+            "stock",
+            "lowStock",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "purchases",
+          "label_en": "Purchases",
+          "label_bn": "ক্রয়",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "collections",
+          "label_en": "Due Collections",
+          "label_bn": "বকেয়া আদায়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "amount",
+            "method",
+            "collector",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pharmacy",
+      "name_en": "Pharmacy Management",
+      "name_bn": "ফার্মেসি ম্যানেজমেন্ট",
+      "icon": "💊",
+      "description": "Medicines with generic/company/batch/expiry, sales, purchases and expiry alerts.",
+      "modules": [
+        {
+          "id": "medicines",
+          "label_en": "Medicines",
+          "label_bn": "ওষুধ",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "generic",
+            "company",
+            "strength",
+            "unit",
+            "batch",
+            "expiry",
+            "cost",
+            "price",
+            "stock",
+            "lowStock",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "sales",
+          "label_en": "Sales",
+          "label_bn": "বিক্রয়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "purchases",
+          "label_en": "Purchases",
+          "label_bn": "ক্রয়",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "suppliers",
+          "label_en": "Suppliers",
+          "label_bn": "সরবরাহকারী",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "expenses",
+          "label_en": "Expenses",
+          "label_bn": "খরচ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "title",
+            "category",
+            "amount",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "farm",
+      "name_en": "Farm & Murgi Suite (Poultry, Fish, Dairy, Crop)",
+      "name_bn": "ফার্ম ও মুরগি ম্যানেজমেন্ট",
+      "icon": "🐔",
+      "description": "Poultry batches, fish ponds, dairy & milk, crop plots, feed stock and farm accounts.",
+      "modules": [
+        {
+          "id": "poultry",
+          "label_en": "Poultry Batches",
+          "label_bn": "মুরগির ব্যাচ",
+          "kind": "neutral",
+          "fields": [
+            "batch",
+            "startDate",
+            "type",
+            "birds",
+            "mortality",
+            "feedKg",
+            "eggs",
+            "avgWeight",
+            "cost",
+            "saleAmount",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "fish",
+          "label_en": "Fish Ponds",
+          "label_bn": "মাছের পুকুর",
+          "kind": "neutral",
+          "fields": [
+            "pond",
+            "species",
+            "fingerlings",
+            "feedKg",
+            "cost",
+            "saleAmount",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "dairy",
+          "label_en": "Dairy Animals & Milk",
+          "label_bn": "গরু ও দুধ",
+          "kind": "income",
+          "fields": [
+            "date",
+            "animal",
+            "type",
+            "milkLitre",
+            "milkSale",
+            "feedCost",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "crops",
+          "label_en": "Crop Plots",
+          "label_bn": "ফসলের জমি",
+          "kind": "neutral",
+          "fields": [
+            "plot",
+            "crop",
+            "area",
+            "plantDate",
+            "harvestDate",
+            "cost",
+            "saleAmount",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "feedStock",
+          "label_en": "Feed Stock",
+          "label_bn": "খাবার স্টক",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "expenses",
+          "label_en": "Farm Expenses",
+          "label_bn": "ফার্ম খরচ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "title",
+            "category",
+            "amount",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "sales",
+          "label_en": "Farm Sales",
+          "label_bn": "ফার্ম বিক্রয়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "name_en": "School, Coaching & Madrasa",
+      "name_bn": "স্কুল, কোচিং ও মাদ্রাসা",
+      "icon": "🎓",
+      "description": "Students, classes, teachers, attendance, fees, exams & results, notices and payroll.",
+      "modules": [
+        {
+          "id": "students",
+          "label_en": "Students",
+          "label_bn": "শিক্ষার্থী",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "roll",
+            "className",
+            "section",
+            "guardian",
+            "phone",
+            "admissionDate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "classes",
+          "label_en": "Classes / Sections",
+          "label_bn": "শ্রেণি / শাখা",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "section",
+            "teacher",
+            "capacity",
+            "monthlyFee",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "teachers",
+          "label_en": "Teachers",
+          "label_bn": "শিক্ষক",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "subject",
+            "qualification",
+            "salary",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "attendance",
+          "label_en": "Attendance",
+          "label_bn": "হাজিরা",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "className",
+            "present",
+            "absent",
+            "leave",
+            "note"
+          ]
+        },
+        {
+          "id": "fees",
+          "label_en": "Fees",
+          "label_bn": "ফি",
+          "kind": "income",
+          "fields": [
+            "date",
+            "student",
+            "className",
+            "feeType",
+            "month",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "exams",
+          "label_en": "Exams & Results",
+          "label_bn": "পরীক্ষা ও ফলাফল",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "exam",
+            "className",
+            "student",
+            "subject",
+            "marks",
+            "fullMarks",
+            "grade",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "notices",
+          "label_en": "Notices",
+          "label_bn": "নোটিশ",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "title",
+            "body",
+            "audience",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "payroll",
+          "label_en": "Payroll",
+          "label_bn": "বেতন",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "name",
+            "month",
+            "amount",
+            "advance",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "manufacturing",
+      "name_en": "Manufacturing & Garments",
+      "name_bn": "ম্যানুফ্যাকচারিং ও গার্মেন্টস",
+      "icon": "🏭",
+      "description": "Buyer & production orders, raw materials, finished goods, workers, wages and shipments.",
+      "modules": [
+        {
+          "id": "buyerOrders",
+          "label_en": "Buyer Orders",
+          "label_bn": "বায়ার অর্ডার",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "production",
+          "label_en": "Production Orders",
+          "label_bn": "প্রোডাকশন অর্ডার",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "orderNo",
+            "item",
+            "qty",
+            "doneQty",
+            "deliveryDate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "rawMaterials",
+          "label_en": "Raw Materials",
+          "label_bn": "কাঁচামাল",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "finishedGoods",
+          "label_en": "Finished Goods",
+          "label_bn": "তৈরি পণ্য",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "sku",
+            "category",
+            "unit",
+            "cost",
+            "price",
+            "stock",
+            "lowStock",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "workers",
+          "label_en": "Workers & Wages",
+          "label_bn": "শ্রমিক ও মজুরি",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "name",
+            "phone",
+            "section",
+            "amount",
+            "advance",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "shipments",
+          "label_en": "Shipments",
+          "label_bn": "শিপমেন্ট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "shipmentNo",
+            "buyer",
+            "destination",
+            "cartons",
+            "value",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "restaurant",
+      "name_en": "Restaurant & Food",
+      "name_bn": "রেস্টুরেন্ট ও ফুড",
+      "icon": "🍽️",
+      "description": "Menu, tables, dine-in/takeaway/delivery orders with kitchen status, ingredients & expenses.",
+      "modules": [
+        {
+          "id": "menu",
+          "label_en": "Menu Items",
+          "label_bn": "মেনু",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "category",
+            "cost",
+            "price",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "tables",
+          "label_en": "Tables",
+          "label_bn": "টেবিল",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "seats",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "orders",
+          "label_en": "Orders",
+          "label_bn": "অর্ডার",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "phone",
+            "orderType",
+            "table",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "ingredients",
+          "label_en": "Ingredients",
+          "label_bn": "উপকরণ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "expenses",
+          "label_en": "Daily Expenses",
+          "label_bn": "দৈনিক খরচ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "title",
+            "category",
+            "amount",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rental",
+      "name_en": "Rental & Real Estate",
+      "name_bn": "ভাড়া ও রিয়েল এস্টেট",
+      "icon": "🏠",
+      "description": "Properties, units, tenants, leases, monthly rent collection, dues and maintenance.",
+      "modules": [
+        {
+          "id": "properties",
+          "label_en": "Properties",
+          "label_bn": "সম্পত্তি",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "address",
+            "type",
+            "owner",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "units",
+          "label_en": "Units",
+          "label_bn": "ইউনিট",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "property",
+            "floor",
+            "rent",
+            "advance",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "tenants",
+          "label_en": "Tenants",
+          "label_bn": "ভাড়াটিয়া",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note",
+            "nid",
+            "unit"
+          ]
+        },
+        {
+          "id": "leases",
+          "label_en": "Leases",
+          "label_bn": "চুক্তি",
+          "kind": "neutral",
+          "fields": [
+            "tenant",
+            "unit",
+            "startDate",
+            "endDate",
+            "rent",
+            "advance",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "rentCollection",
+          "label_en": "Rent Collection",
+          "label_bn": "ভাড়া আদায়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "unit",
+            "month",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "maintenance",
+          "label_en": "Maintenance",
+          "label_bn": "রক্ষণাবেক্ষণ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "title",
+            "unit",
+            "amount",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "clinic",
+      "name_en": "Clinic & Diagnostic Lab",
+      "name_bn": "ক্লিনিক ও ডায়াগনস্টিক ল্যাব",
+      "icon": "🏥",
+      "description": "Patients, appointments, doctors, diagnostic tests, lab reports and billing.",
+      "modules": [
+        {
+          "id": "patients",
+          "label_en": "Patients",
+          "label_bn": "রোগী",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "age",
+            "gender",
+            "address",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "appointments",
+          "label_en": "Appointments",
+          "label_bn": "অ্যাপয়েন্টমেন্ট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "patient",
+            "doctor",
+            "time",
+            "fee",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "doctors",
+          "label_en": "Doctors",
+          "label_bn": "ডাক্তার",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "specialty",
+            "phone",
+            "schedule",
+            "fee",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "tests",
+          "label_en": "Diagnostic Tests",
+          "label_bn": "ডায়াগনস্টিক টেস্ট",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "code",
+            "category",
+            "price",
+            "deliveryTime",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "labReports",
+          "label_en": "Lab Reports",
+          "label_bn": "ল্যাব রিপোর্ট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "patient",
+            "test",
+            "result",
+            "deliveryDate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "billing",
+          "label_en": "Billing",
+          "label_bn": "বিলিং",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transport",
+      "name_en": "Transport & Logistics",
+      "name_bn": "পরিবহন ও লজিস্টিকস",
+      "icon": "🚚",
+      "description": "Vehicles, drivers, trips, consignments, fuel & maintenance, client invoices and dues.",
+      "modules": [
+        {
+          "id": "vehicles",
+          "label_en": "Vehicles",
+          "label_bn": "যানবাহন",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "regNo",
+            "type",
+            "fitnessExpiry",
+            "taxExpiry",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "drivers",
+          "label_en": "Drivers",
+          "label_bn": "চালক",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "licence",
+            "salary",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "trips",
+          "label_en": "Trips / Bookings",
+          "label_bn": "ট্রিপ / বুকিং",
+          "kind": "income",
+          "fields": [
+            "date",
+            "client",
+            "phone",
+            "vehicle",
+            "driver",
+            "from",
+            "to",
+            "fare",
+            "advance",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "consignments",
+          "label_en": "Consignments",
+          "label_bn": "কনসাইনমেন্ট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "trackingNo",
+            "sender",
+            "receiver",
+            "phone",
+            "destination",
+            "charge",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "fuelMaintenance",
+          "label_en": "Fuel & Maintenance",
+          "label_bn": "জ্বালানি ও রক্ষণাবেক্ষণ",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "vehicle",
+            "category",
+            "litre",
+            "amount",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "invoices",
+          "label_en": "Client Invoices",
+          "label_bn": "ক্লায়েন্ট ইনভয়েস",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "name_en": "Service, Repair & Salon",
+      "name_bn": "সার্ভিস, রিপেয়ার ও সেলুন",
+      "icon": "🛠️",
+      "description": "Service catalog, appointments, repair job cards, parts, billing and staff commission.",
+      "modules": [
+        {
+          "id": "services",
+          "label_en": "Services & Prices",
+          "label_bn": "সার্ভিস ও মূল্য",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "category",
+            "price",
+            "duration",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "appointments",
+          "label_en": "Appointments",
+          "label_bn": "অ্যাপয়েন্টমেন্ট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "customer",
+            "phone",
+            "service",
+            "staff",
+            "time",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "jobCards",
+          "label_en": "Repair Job Cards",
+          "label_bn": "রিপেয়ার জব কার্ড",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "jobNo",
+            "customer",
+            "phone",
+            "device",
+            "problem",
+            "estimate",
+            "advance",
+            "deliveryDate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "parts",
+          "label_en": "Parts Used",
+          "label_bn": "পার্টস",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "billing",
+          "label_en": "Billing",
+          "label_bn": "বিলিং",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "commission",
+          "label_en": "Staff Commission",
+          "label_bn": "স্টাফ কমিশন",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "name",
+            "salesAmount",
+            "percent",
+            "amount",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ngo",
+      "name_en": "NGO & Microfinance",
+      "name_bn": "এনজিও ও ক্ষুদ্রঋণ",
+      "icon": "🤝",
+      "description": "Members, groups, savings, loans with installments, collections, overdue and field officers.",
+      "modules": [
+        {
+          "id": "members",
+          "label_en": "Members",
+          "label_bn": "সদস্য",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "group",
+            "village",
+            "joinDate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "groups",
+          "label_en": "Groups",
+          "label_bn": "গ্রুপ",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "area",
+            "officer",
+            "meetingDay",
+            "members",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "savings",
+          "label_en": "Savings",
+          "label_bn": "সঞ্চয়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "member",
+            "type",
+            "amount",
+            "balance",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "loans",
+          "label_en": "Loans",
+          "label_bn": "ঋণ",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "member",
+            "group",
+            "purpose",
+            "principal",
+            "installments",
+            "installmentAmount",
+            "paidInstallments",
+            "outstanding",
+            "nextDueDate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "collections",
+          "label_en": "Collections",
+          "label_bn": "আদায়",
+          "kind": "income",
+          "fields": [
+            "date",
+            "member",
+            "type",
+            "amount",
+            "officer",
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "officers",
+          "label_en": "Field Officers",
+          "label_bn": "মাঠ কর্মী",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "area",
+            "salary",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hotel",
+      "name_en": "Hotel & Guest House",
+      "name_bn": "হোটেল ও গেস্ট হাউস",
+      "icon": "🏨",
+      "description": "Rooms, bookings, check-in/out, housekeeping, guests and billing.",
+      "modules": [
+        {
+          "id": "rooms",
+          "label_en": "Rooms",
+          "label_bn": "রুম",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "type",
+            "capacity",
+            "rate",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "bookings",
+          "label_en": "Bookings",
+          "label_bn": "বুকিং",
+          "kind": "neutral",
+          "fields": [
+            "guest",
+            "phone",
+            "room",
+            "checkIn",
+            "checkOut",
+            "nights",
+            "guests",
+            "rate",
+            "total",
+            "advance",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "checkinout",
+          "label_en": "Check-in / Check-out",
+          "label_bn": "চেক-ইন / চেক-আউট",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "guest",
+            "room",
+            "type",
+            "time",
+            "idProof",
+            "note"
+          ]
+        },
+        {
+          "id": "housekeeping",
+          "label_en": "Housekeeping",
+          "label_bn": "হাউসকিপিং",
+          "kind": "neutral",
+          "fields": [
+            "date",
+            "room",
+            "staff",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "guests",
+          "label_en": "Guests",
+          "label_bn": "অতিথি",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note",
+            "idProof"
+          ]
+        },
+        {
+          "id": "billing",
+          "label_en": "Billing",
+          "label_bn": "বিলিং",
+          "kind": "income",
+          "fields": [
+            "date",
+            "party",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ecommerce",
+      "name_en": "E-commerce & Online Orders",
+      "name_bn": "ই-কমার্স ও অনলাইন অর্ডার",
+      "icon": "🌐",
+      "description": "Products, online order pipeline, customers, courier/delivery, COD payments and returns.",
+      "modules": [
+        {
+          "id": "products",
+          "label_en": "Products",
+          "label_bn": "পণ্য",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "sku",
+            "category",
+            "unit",
+            "cost",
+            "price",
+            "stock",
+            "lowStock",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "orders",
+          "label_en": "Online Orders",
+          "label_bn": "অনলাইন অর্ডার",
+          "kind": "income",
+          "fields": [
+            "date",
+            "orderNo",
+            "party",
+            "phone",
+            "address",
+            "items",
+            "subtotal",
+            "discount",
+            "vat",
+            "total",
+            "paid",
+            "due",
+            "method",
+            "courier",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "customers",
+          "label_en": "Customers",
+          "label_bn": "ক্রেতা",
+          "kind": "neutral",
+          "fields": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "openingDue",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "courier",
+          "label_en": "Courier / Delivery",
+          "label_bn": "কুরিয়ার / ডেলিভারি",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "orderNo",
+            "courier",
+            "trackingNo",
+            "amount",
+            "status",
+            "note"
+          ]
+        },
+        {
+          "id": "returns",
+          "label_en": "Returns",
+          "label_bn": "রিটার্ন",
+          "kind": "expense",
+          "fields": [
+            "date",
+            "orderNo",
+            "customer",
+            "reason",
+            "amount",
+            "status",
+            "note"
+          ]
+        }
+      ]
+    }
+  ]
+}

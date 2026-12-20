@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BizSuite BD — One Platform • Every Business Industry</title>
+<meta name="description" content="BizSuite BD: 15 real-world business softwares in one platform — construction, POS, pharmacy, farm, school, clinic, hotel, NGO and more. Developed by Shiboshree Roy, Qodora.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">B</div>
+      <div>
+        <div class="brand-name">BizSuite BD</div>
+        <div class="brand-sub">One Platform • Every Business</div>
+      </div>
+      <button id="sidebarClose" class="icon-btn only-mobile" aria-label="Close menu">✕</button>
+    </div>
+    <nav id="sideNav" aria-label="Main"></nav>
+    <div class="side-foot">
+      <div>Developed by <strong>Shiboshree Roy</strong></div>
+      <div>Qodora Software Solution Service Ltd.</div>
+    </div>
+  </aside>
+  <div id="scrim"></div>
+  <div id="mainWrap">
+    <header id="topbar">
+      <button id="menuBtn" class="icon-btn only-mobile" aria-label="Open menu">☰</button>
+      <div id="topTitle">
+        <h1 id="pageTitle">App Registry</h1>
+        <p id="pageSub">সব ব্যবসার সফটওয়্যার এক প্ল্যাটফর্মে</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn ghost" id="backupBtn" title="Download full JSON backup">⬇ Backup</button>
+        <label class="btn ghost" title="Restore from JSON backup">⬆ Restore
+          <input type="file" id="restoreInput" accept="application/json" hidden>
+        </label>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <footer id="foot">BizSuite BD • Local-first: your data stays in this browser (localStorage). Take regular JSON backups.</footer>
+  </div>
+</div>
+
+<div id="modalWrap" hidden>
+  <div id="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <h2 id="modalTitle"></h2>
+      <button class="icon-btn" id="modalClose" aria-label="Close">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="printArea"></div>
+
+<script src="js/registry.js"></script>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

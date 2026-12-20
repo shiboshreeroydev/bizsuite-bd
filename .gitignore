@@ -1,0 +1,24 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+google-services.json
+*.keystore
+*.jks
+
+# Dependencies / build output
+node_modules/
+dist/
+build/
+
+# Local data & backups (user business data stays out of git)
+*.backup.json
+bizsuite-bd-backup-*.json
+backups/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
